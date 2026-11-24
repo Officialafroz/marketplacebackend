@@ -1,8 +1,7 @@
-package com.elevata.marketplace.catalogs.eventhandlers;
+package com.elevata.marketplace.catalogs.eventhandler;
 
 import com.elevata.marketplace.catalogs.CatalogService;
 import com.elevata.marketplace.stock.StockResponse;
-import com.elevata.marketplace.stock.AddStock;
 import com.elevata.marketplace.stock.CatalogUpdate;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

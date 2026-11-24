@@ -1,4 +1,4 @@
-package com.elevata.marketplace.stock.eventhander;
+package com.elevata.marketplace.stock.eventhandler;
 
 import com.elevata.marketplace.stock.AddStock;
 import com.elevata.marketplace.stock.ReduceStock;

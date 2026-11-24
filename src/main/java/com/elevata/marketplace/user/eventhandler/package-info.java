@@ -1,4 +1,4 @@
 @NullMarked
-package com.elevata.marketplace.stock.eventhander;
+package com.elevata.marketplace.user.eventhandler;
 
 import org.jspecify.annotations.NullMarked;

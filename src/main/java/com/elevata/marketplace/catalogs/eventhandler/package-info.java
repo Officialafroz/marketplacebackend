@@ -1,4 +1,4 @@
 @NullMarked
-package com.elevata.marketplace.catalogs.eventhandlers;
+package com.elevata.marketplace.catalogs.eventhandler;
 
 import org.jspecify.annotations.NullMarked;

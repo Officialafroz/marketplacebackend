@@ -1,4 +1,4 @@
-package com.elevata.marketplace.user.eventhandlers;
+package com.elevata.marketplace.user.eventhandler;
 
 import com.elevata.marketplace.user.AddAppUser;
 import com.elevata.marketplace.user.AppUserService;
